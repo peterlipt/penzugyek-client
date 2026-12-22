@@ -1,0 +1,8 @@
+{
+  "client_id": "https://peterlipt.github.io/penzugyek-client/client.json",
+  "client_name": "Pénzügyek",
+  "redirect_uris": ["http://localhost:4780/lightyear/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
